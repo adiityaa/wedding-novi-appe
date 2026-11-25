@@ -4,7 +4,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Jalan Saja - Appe & Novi",
-  description: "Wedding Invitation Novi & Appe.",
+  description: "Wedding Invitation by Aditya Dwi Aprianto",
   generator: "adityadwiaprianto",
   authors: [
     {
