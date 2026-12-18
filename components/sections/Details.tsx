@@ -15,7 +15,7 @@ export default function Details({ onNext }: DetailsProps) {
           <article>
             <div>
               <p className="event-type">Pemberkatan</p>
-              <h3>09:00 — 11:00 WIB</h3>
+              <h3>08:00 — 11:00 WIB</h3>
               <p className="text-bold">Gereja Kristen Jawa Purwodadi</p>
               <p>
                 Jl. Pemuda No.9, Purwodadi, Kec. Purwodadi, Kabupaten Grobogan,

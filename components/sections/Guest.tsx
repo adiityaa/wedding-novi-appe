@@ -4,10 +4,13 @@ import { ChevronDown } from "lucide-react";
 import { motion } from "framer-motion";
 import { forwardRef } from "react";
 
-type GreetingProps = { onOpen?: () => void };
+type GreetingProps = {
+  onOpen?: () => void;
+  guestName?: string;
+};
 
 const Greeting = forwardRef<HTMLDivElement, GreetingProps>(
-  ({ onOpen }, ref) => {
+  ({ onOpen, guestName = "Tamu Undangan" }, ref) => {
     return (
       <section
         className="greeting section-panel"
@@ -21,14 +24,18 @@ const Greeting = forwardRef<HTMLDivElement, GreetingProps>(
           transition={{ duration: 0.8, ease: "easeOut" }}
         >
           <p className="eyebrow">Dengan penuh syukur</p>
+
           <h2 id="greeting-title">
             Kepada,
             <br />
           </h2>
+
           <h2 className="greeting-guest">
-            <em>Tamu Undangan</em>
+            <em>{guestName}</em>
           </h2>
+
           <span className="greeting-rule" aria-hidden="true" />
+
           <p className="greeting-text">
             Lorem ipsum, dolor sit amet consectetur adipisicing elit. Reiciendis
             corrupti delectus officiis soluta sunt consequuntur molestiae autem

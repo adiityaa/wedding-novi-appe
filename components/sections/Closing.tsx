@@ -33,7 +33,7 @@ export default function Closing() {
 
         <iframe
           title="GKJ Purwodadi"
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3959.349037540966!2d110.91423047508007!3d-7.085474792917507!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e70b065707bb329%3A0xf390a578fe69724d!2sGKJ%20Purwodadi%2C%20Grobogan%2C%20Jawa%20Tengah!5e0!3m2!1sen!2sid!4v1793239758467!5m2!1sen!2sid"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3959.3513094289515!2d110.91400507467766!3d-7.085210292917809!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e70b06486d23329%3A0x8cff2d3d4418d941!2sGereja%20Kristen%20Jawa%20Purwodadi!5e0!3m2!1sen!2sid!4v1797604568841!5m2!1sen!2sid"
           loading="lazy"
           onLoad={() => setIsLoading(false)}
         />

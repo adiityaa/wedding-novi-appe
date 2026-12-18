@@ -11,7 +11,11 @@ import Closing from "@/components/sections/Closing";
 
 const TOTAL = 6; // greeting, cover, story, details, gallery, closing
 
-export default function Page() {
+export default function Page({
+  guestName = "Tamu Undangan",
+}: {
+  guestName?: string;
+}) {
   const scrollerRef = useRef<HTMLElement>(null);
   const coverRef = useRef<HTMLDivElement>(null);
   const audioRef = useRef<HTMLAudioElement>(null);
@@ -166,7 +170,7 @@ export default function Page() {
         </button>
       )}
 
-      <Greeting ref={coverRef} onOpen={() => goTo(1)} />
+      <Greeting guestName={guestName} ref={coverRef} onOpen={() => goTo(1)} />
       <Cover />
       <Story onNext={() => goTo(3)} />
       <Details onNext={() => goTo(4)} />

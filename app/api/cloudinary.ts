@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import cloudinary from "@/lib/cloudinary";
 
-export async function GET() {
+export async function GET_CLOUDINARY(req: Request) {
   try {
     const folder = process.env.CLOUDINARY_GALLERY_FOLDER;
 

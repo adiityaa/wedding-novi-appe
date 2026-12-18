@@ -79,7 +79,7 @@ export default function Gallery({
         setIsGalleryLoading(true);
         setError(null);
 
-        const response = await fetch("/api/gallery", {
+        const response = await fetch("/api", {
           signal: controller.signal,
         });
 
