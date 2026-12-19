@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 
-const SHEET_ID = "12Tc5hAFHWGp86RXqm7Mp0nIMUaHtmjccIAOiP5DiiCE";
-const SHEET_NAME = "Guest List";
+const SHEET_ID = "1T3nqbqkvs6FJXmZZ2q6b_kRkObcN-ni9r5nhsJfZYUI";
+const SHEET_NAME = "Guest List Simpeng";
 
 export async function GET_SHEET(req: Request) {
   const { searchParams } = new URL(req.url);

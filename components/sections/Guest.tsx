@@ -23,25 +23,11 @@ const Greeting = forwardRef<HTMLDivElement, GreetingProps>(
           viewport={{ once: true, amount: 0.4 }}
           transition={{ duration: 0.8, ease: "easeOut" }}
         >
-          <p className="eyebrow">Dengan penuh syukur</p>
-
-          <h2 id="greeting-title">
-            Kepada,
-            <br />
-          </h2>
+          <p className="eyebrow">Kepada Yang Terhormat,</p>
 
           <h2 className="greeting-guest">
             <em>{guestName}</em>
           </h2>
-
-          <span className="greeting-rule" aria-hidden="true" />
-
-          <p className="greeting-text">
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Reiciendis
-            corrupti delectus officiis soluta sunt consequuntur molestiae autem
-            quisquam libero odio mollitia animi dolorum nihil odit ratione, ipsa
-            consequatur ullam voluptas.
-          </p>
         </motion.div>
 
         <button

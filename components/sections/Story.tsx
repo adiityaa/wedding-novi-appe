@@ -41,10 +41,10 @@ const storyContent = (
     ideal, hingga berusaha berdamai dengan masa lalu yang penuh kubangan.
     <br />
     <br />
-    Desember 2025—yang dulu berbeda kini mulai seirama. Gereja sedikit banyak
-    ikut andil. Kami sudah mantap dengan keputusan yang kami ambil—kami lamaran.
-    Sederhana, tanpa dekorasi dan hiasan warna-warni, cukup orang tua serta doa
-    yang ikut mengiringi.
+    Desember 2025—yang dulu berbeda kini mulai seirama. Menaggalkan ego, memilih
+    untuk terus bersama. Kami sudah mantap dengan keputusan yang kami ambil—kami
+    lamaran. Sederhana, tanpa dekorasi dan hiasan warna-warni, cukup orang tua
+    serta doa yang ikut mengiringi.
     <br />
     <br />
     18 Januari 2027—hari Senin—kami akan mengucapkan janji untuk saling memiliki
@@ -54,8 +54,8 @@ const storyContent = (
     <br />
     <br />
     Terima kasih untuk orang tua, saudara, keluarga, sahabat, dan orang-orang
-    yang telah menemani dan menjadi support sistem yang luar biasa menyenangkan.
-    Terima kasih atas doa baik kalian.
+    yang telah menemani dan menjadi <em>support system</em> yang luar biasa
+    menyenangkan. Terima kasih atas doa baik kalian.
     <br />
     <br />
     <br />
